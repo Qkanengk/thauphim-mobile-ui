@@ -1,0 +1,47 @@
+{
+  "expo": {
+    "name": "ThauPhim",
+    "slug": "thaophim-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1b1b1b"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.thaophim.app"
+    },
+    "android": {
+      "package": "com.thaophim.app",
+      "versionCode": 1,
+      "adaptiveIcon": {
+        "backgroundColor": "#1b1b1b",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "INTERNET"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-image",
+      "expo-screen-orientation"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "90a578f4-f42b-44fc-8999-fed8203724d0"
+      }
+    }
+  }
+}
